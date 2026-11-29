@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mx26pgjx_ujkv9f",
+      "at": "2026-11-29T18:40:25.062Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 0,
+      "error": "Rejected: body too thin (544 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mx0qb92t_ry2p7i",
       "at": "2026-11-28T18:13:42.159Z",
       "status": "error",
@@ -672,19 +682,6 @@
       "slug": "print-on-demand-vs-digital-downloads-which-side-hustle-makes-more-money-in-2025",
       "prUrl": "https://github.com/alihamzaio/portfolio/pull/26",
       "postUrl": "/blog/print-on-demand-vs-digital-downloads-which-side-hustle-makes-more-money-in-2025",
-      "reason": "Published on schedule"
-    },
-    {
-      "id": "run_mufv9m9n_b9iqpo",
-      "at": "2026-09-24T18:29:49.688Z",
-      "status": "ok",
-      "attempts": 1,
-      "weekdayUtc": 4,
-      "topic": "Making Money with AI Prompt Marketplaces in 2025",
-      "title": "Earn $1,000+ a Month Selling AI Prompts in 2025 - A Practical Guide",
-      "slug": "earn-1-000-a-month-selling-ai-prompts-in-2025-a-practical-guide",
-      "prUrl": "https://github.com/alihamzaio/portfolio/pull/25",
-      "postUrl": "/blog/earn-1-000-a-month-selling-ai-prompts-in-2025-a-practical-guide",
       "reason": "Published on schedule"
     }
   ]
