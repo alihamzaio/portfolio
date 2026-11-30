@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mx3w7md5_pvv6fi",
+      "at": "2026-11-30T23:22:08.974Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 1,
+      "error": "Model did not return JSON",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mx26pgjx_ujkv9f",
       "at": "2026-11-29T18:40:25.062Z",
       "status": "error",
@@ -669,19 +679,6 @@
       "slug": "can-a-30-minute-ai-prompt-routine-earn-you-500-a-month-my-real-world-test",
       "prUrl": "https://github.com/alihamzaio/portfolio/pull/32",
       "postUrl": "/blog/can-a-30-minute-ai-prompt-routine-earn-you-500-a-month-my-real-world-test",
-      "reason": "Published on schedule"
-    },
-    {
-      "id": "run_mufvrvs1_iwxlnj",
-      "at": "2026-09-24T18:44:01.787Z",
-      "status": "ok",
-      "attempts": 1,
-      "weekdayUtc": 4,
-      "topic": "Side hustle comparison: Print‑on‑Demand vs Digital Downloads in 2025",
-      "title": "Print‑on‑Demand vs Digital Downloads: Which side hustle makes more money in 2025?",
-      "slug": "print-on-demand-vs-digital-downloads-which-side-hustle-makes-more-money-in-2025",
-      "prUrl": "https://github.com/alihamzaio/portfolio/pull/26",
-      "postUrl": "/blog/print-on-demand-vs-digital-downloads-which-side-hustle-makes-more-money-in-2025",
       "reason": "Published on schedule"
     }
   ]
