@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mx5u0z6q_cjlv58",
+      "at": "2026-12-02T07:56:32.096Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 3,
+      "error": "Rejected: body too thin (607 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mx3w7md5_pvv6fi",
       "at": "2026-11-30T23:22:08.974Z",
       "status": "error",
@@ -666,19 +676,6 @@
       "slug": "which-ai-tools-actually-boost-freelance-earnings-in-2024-my-hands-on-review",
       "prUrl": "https://github.com/alihamzaio/portfolio/pull/34",
       "postUrl": "/blog/which-ai-tools-actually-boost-freelance-earnings-in-2024-my-hands-on-review",
-      "reason": "Published on schedule"
-    },
-    {
-      "id": "run_mufx88m3_2tqf8f",
-      "at": "2026-09-24T19:24:44.535Z",
-      "status": "ok",
-      "attempts": 1,
-      "weekdayUtc": 4,
-      "topic": "AI-powered side-hustle workflow for freelancers",
-      "title": "Can a 30-minute AI Prompt Routine Earn You $500 a Month? My Real-World Test",
-      "slug": "can-a-30-minute-ai-prompt-routine-earn-you-500-a-month-my-real-world-test",
-      "prUrl": "https://github.com/alihamzaio/portfolio/pull/32",
-      "postUrl": "/blog/can-a-30-minute-ai-prompt-routine-earn-you-500-a-month-my-real-world-test",
       "reason": "Published on schedule"
     }
   ]
