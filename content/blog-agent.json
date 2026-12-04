@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mx9cm3im_i3ecr7",
+      "at": "2026-12-04T19:00:09.133Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 5,
+      "error": "Rejected: body too thin (493 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mx7jc4fl_wl2tm7",
       "at": "2026-12-03T12:32:48.713Z",
       "status": "error",
@@ -660,19 +670,6 @@
       "slug": "can-selling-ai-generated-social-media-templates-really-earn-you-200-a-week-my-te",
       "prUrl": "https://github.com/alihamzaio/portfolio/commit/6356f2ed31f514db775ee99aeec39dbad054124d",
       "postUrl": "/blog/can-selling-ai-generated-social-media-templates-really-earn-you-200-a-week-my-te",
-      "reason": "Published on schedule"
-    },
-    {
-      "id": "run_mukv21hr_aoza2a",
-      "at": "2026-09-28T06:22:47.016Z",
-      "status": "ok",
-      "attempts": 1,
-      "weekdayUtc": 1,
-      "topic": "AI tools, prompts, and workflows that save time or make money",
-      "title": "I tried a 5-minute AI prompt workflow - did it boost my freelance income?",
-      "slug": "i-tried-a-5-minute-ai-prompt-workflow-did-it-boost-my-freelance-income",
-      "prUrl": "https://github.com/alihamzaio/portfolio/commit/4657a1719796eac8b32a4fb0b5c8cef0b663e5dd",
-      "postUrl": "/blog/i-tried-a-5-minute-ai-prompt-workflow-did-it-boost-my-freelance-income",
       "reason": "Published on schedule"
     }
   ]
