@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxdx7tcv_y9xboc",
+      "at": "2026-12-07T23:47:59.411Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 1,
+      "error": "Rejected: body too thin (558 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxc6vlut_q04ngc",
       "at": "2026-12-06T18:42:53.617Z",
       "status": "error",
@@ -662,14 +672,6 @@
       "prUrl": "https://github.com/alihamzaio/portfolio/commit/2558db4fa794dd30cecb94f7b312b1910f61448b",
       "postUrl": "/blog/can-i-earn-a-reliable-side-hustle-selling-custom-chatgpt-prompts-my-realistic-ex",
       "reason": "Published on schedule"
-    },
-    {
-      "id": "run_muoxnpp0_2samj3",
-      "at": "2026-10-01T02:46:42.132Z",
-      "status": "skipped",
-      "reason": "Not a publish day (UTC weekday 4). Schedule: 1,3,5",
-      "attempts": 0,
-      "weekdayUtc": 4
     }
   ]
 }
