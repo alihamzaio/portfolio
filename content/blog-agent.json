@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxf8n5wo_2fk93m",
+      "at": "2026-12-08T21:55:37.454Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 2,
+      "error": "Rejected: body too thin (465 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxdx7tcv_y9xboc",
       "at": "2026-12-07T23:47:59.411Z",
       "status": "error",
@@ -659,19 +669,6 @@
       "prUrl": "https://github.com/alihamzaio/portfolio/commit/f5197dbb1d58cb9b187d7e055dde87baa226e742",
       "postUrl": "/blog/i-built-a-3-step-ai-email-drafting-workflow-did-it-really-free-up-time-and-boost",
       "reason": "Retry succeeded"
-    },
-    {
-      "id": "run_mur60ayh_edrwa5",
-      "at": "2026-10-02T16:15:58.782Z",
-      "status": "ok",
-      "attempts": 1,
-      "weekdayUtc": 5,
-      "topic": "AI tools & side-hustle",
-      "title": "Can I earn a reliable side-hustle selling custom ChatGPT prompts? My realistic experiment",
-      "slug": "can-i-earn-a-reliable-side-hustle-selling-custom-chatgpt-prompts-my-realistic-ex",
-      "prUrl": "https://github.com/alihamzaio/portfolio/commit/2558db4fa794dd30cecb94f7b312b1910f61448b",
-      "postUrl": "/blog/can-i-earn-a-reliable-side-hustle-selling-custom-chatgpt-prompts-my-realistic-ex",
-      "reason": "Published on schedule"
     }
   ]
 }
