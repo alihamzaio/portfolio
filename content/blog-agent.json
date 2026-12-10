@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxgudzo2_uk6se2",
+      "at": "2026-12-10T00:52:07.207Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 4,
+      "error": "Rejected: body too thin (417 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxf8n5wo_2fk93m",
       "at": "2026-12-08T21:55:37.454Z",
       "status": "error",
@@ -654,20 +664,6 @@
       "slug": "can-ai-generated-freelance-proposals-really-land-more-clients-my-test",
       "prUrl": "https://github.com/alihamzaio/portfolio/commit/de372d0e76e023dff3e0dd9499c5472ed5bdb4c3",
       "postUrl": "/blog/can-ai-generated-freelance-proposals-really-land-more-clients-my-test",
-      "reason": "Retry succeeded"
-    },
-    {
-      "id": "run_muydoovi_oo87gb",
-      "at": "2026-10-07T17:25:17.127Z",
-      "status": "ok",
-      "attempts": 2,
-      "retryOf": "run_muvmtbgo_5az8r1",
-      "weekdayUtc": 3,
-      "topic": "AI email drafting workflow for freelancers",
-      "title": "I built a 3-step AI email drafting workflow - did it really free up time and boost my freelance earnings?",
-      "slug": "i-built-a-3-step-ai-email-drafting-workflow-did-it-really-free-up-time-and-boost",
-      "prUrl": "https://github.com/alihamzaio/portfolio/commit/f5197dbb1d58cb9b187d7e055dde87baa226e742",
-      "postUrl": "/blog/i-built-a-3-step-ai-email-drafting-workflow-did-it-really-free-up-time-and-boost",
       "reason": "Retry succeeded"
     }
   ]
