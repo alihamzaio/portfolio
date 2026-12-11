@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxif6pi0_dz4lht",
+      "at": "2026-12-11T03:22:05.539Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 5,
+      "error": "Rejected: body too thin (796 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxgudzo2_uk6se2",
       "at": "2026-12-10T00:52:07.207Z",
       "status": "error",
@@ -650,20 +660,6 @@
       "slug": "how-i-built-a-200-a-week-tiktok-micro-video-side-hustle-with-ai-tools",
       "prUrl": "https://github.com/alihamzaio/portfolio/commit/d8398e2b863a6c973210fdd98f30ace26fc17724",
       "postUrl": "/blog/how-i-built-a-200-a-week-tiktok-micro-video-side-hustle-with-ai-tools",
-      "reason": "Retry succeeded"
-    },
-    {
-      "id": "run_mv17mx0y_puv8qn",
-      "at": "2026-10-09T16:59:15.201Z",
-      "status": "ok",
-      "attempts": 2,
-      "retryOf": "run_muvmtbgo_5az8r1",
-      "weekdayUtc": 5,
-      "topic": "AI-driven freelance proposal automation",
-      "title": "Can AI-generated freelance proposals really land more clients? My test",
-      "slug": "can-ai-generated-freelance-proposals-really-land-more-clients-my-test",
-      "prUrl": "https://github.com/alihamzaio/portfolio/commit/de372d0e76e023dff3e0dd9499c5472ed5bdb4c3",
-      "postUrl": "/blog/can-ai-generated-freelance-proposals-really-land-more-clients-my-test",
       "reason": "Retry succeeded"
     }
   ]
