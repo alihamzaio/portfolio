@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxjuhw4d_j7u3zy",
+      "at": "2026-12-12T03:18:27.745Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 6,
+      "error": "Rejected: body too thin (522 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxif6pi0_dz4lht",
       "at": "2026-12-11T03:22:05.539Z",
       "status": "error",
@@ -646,20 +656,6 @@
       "slug": "how-a-simple-ai-newsletter-workflow-saved-me-hours-and-added-extra-income",
       "prUrl": "https://github.com/alihamzaio/portfolio/commit/5b24660aecbeb773522f952398221501ad9b2244",
       "postUrl": "/blog/how-a-simple-ai-newsletter-workflow-saved-me-hours-and-added-extra-income",
-      "reason": "Retry succeeded"
-    },
-    {
-      "id": "run_mv5nzg96_grggds",
-      "at": "2026-10-12T19:47:58.558Z",
-      "status": "ok",
-      "attempts": 2,
-      "retryOf": "run_muvmtbgo_5az8r1",
-      "weekdayUtc": 1,
-      "topic": "AI-generated micro-video side hustle",
-      "title": "How I built a $200-a-week TikTok micro-video side hustle with AI tools",
-      "slug": "how-i-built-a-200-a-week-tiktok-micro-video-side-hustle-with-ai-tools",
-      "prUrl": "https://github.com/alihamzaio/portfolio/commit/d8398e2b863a6c973210fdd98f30ace26fc17724",
-      "postUrl": "/blog/how-i-built-a-200-a-week-tiktok-micro-video-side-hustle-with-ai-tools",
       "reason": "Retry succeeded"
     }
   ]
