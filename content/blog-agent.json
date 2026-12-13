@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxl73jtp_g520yv",
+      "at": "2026-12-13T01:58:59.826Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 0,
+      "error": "Rejected: body too thin (425 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxjuhw4d_j7u3zy",
       "at": "2026-12-12T03:18:27.745Z",
       "status": "error",
@@ -642,20 +652,6 @@
       "slug": "does-an-ai-proposal-writer-really-save-me-time-and-win-more-gigs-my-2-week-test",
       "prUrl": "https://github.com/alihamzaio/portfolio/commit/41c57f7736de168d9260b8d13a0cb62b5455b869",
       "postUrl": "/blog/does-an-ai-proposal-writer-really-save-me-time-and-win-more-gigs-my-2-week-test",
-      "reason": "Retry succeeded"
-    },
-    {
-      "id": "run_mv88u6he_fg4txo",
-      "at": "2026-10-14T15:07:16.884Z",
-      "status": "ok",
-      "attempts": 2,
-      "retryOf": "run_muvmtbgo_5az8r1",
-      "weekdayUtc": 3,
-      "topic": "AI-powered newsletter curation side hustle",
-      "title": "How a simple AI newsletter workflow saved me hours and added extra income",
-      "slug": "how-a-simple-ai-newsletter-workflow-saved-me-hours-and-added-extra-income",
-      "prUrl": "https://github.com/alihamzaio/portfolio/commit/5b24660aecbeb773522f952398221501ad9b2244",
-      "postUrl": "/blog/how-a-simple-ai-newsletter-workflow-saved-me-hours-and-added-extra-income",
       "reason": "Retry succeeded"
     }
   ]
