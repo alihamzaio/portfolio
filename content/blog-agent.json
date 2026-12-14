@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxmma6iz_4e0y23",
+      "at": "2026-12-14T01:51:49.601Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 1,
+      "error": "Rejected: body too thin (548 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxl73jtp_g520yv",
       "at": "2026-12-13T01:58:59.826Z",
       "status": "error",
@@ -638,20 +648,6 @@
       "slug": "can-ai-really-help-me-price-my-freelance-projects-better-my-test",
       "prUrl": "https://github.com/alihamzaio/portfolio/commit/c5fd7d9eb679197e26dcd7129c95c444aaad13b0",
       "postUrl": "/blog/can-ai-really-help-me-price-my-freelance-projects-better-my-test",
-      "reason": "Retry succeeded"
-    },
-    {
-      "id": "run_mvb346hy_j7b85y",
-      "at": "2026-10-16T14:50:24.319Z",
-      "status": "ok",
-      "attempts": 2,
-      "retryOf": "run_muvmtbgo_5az8r1",
-      "weekdayUtc": 5,
-      "topic": "AI tools for freelance proposal automation",
-      "title": "Does an AI proposal writer really save me time and win more gigs? My 2-week test",
-      "slug": "does-an-ai-proposal-writer-really-save-me-time-and-win-more-gigs-my-2-week-test",
-      "prUrl": "https://github.com/alihamzaio/portfolio/commit/41c57f7736de168d9260b8d13a0cb62b5455b869",
-      "postUrl": "/blog/does-an-ai-proposal-writer-really-save-me-time-and-win-more-gigs-my-2-week-test",
       "reason": "Retry succeeded"
     }
   ]
