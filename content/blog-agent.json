@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxoe1ob5_oi9xyy",
+      "at": "2026-12-15T07:36:48.167Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 2,
+      "error": "Rejected: body too thin (431 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxmma6iz_4e0y23",
       "at": "2026-12-14T01:51:49.601Z",
       "status": "error",
@@ -635,20 +645,6 @@
       "reason": "Already published successfully today",
       "attempts": 0,
       "weekdayUtc": 1
-    },
-    {
-      "id": "run_mveuldp5_ldzble",
-      "at": "2026-10-19T06:02:54.958Z",
-      "status": "ok",
-      "attempts": 2,
-      "retryOf": "run_muvmtbgo_5az8r1",
-      "weekdayUtc": 1,
-      "topic": "AI-driven pricing models for freelancers",
-      "title": "Can AI really help me price my freelance projects better? My test",
-      "slug": "can-ai-really-help-me-price-my-freelance-projects-better-my-test",
-      "prUrl": "https://github.com/alihamzaio/portfolio/commit/c5fd7d9eb679197e26dcd7129c95c444aaad13b0",
-      "postUrl": "/blog/can-ai-really-help-me-price-my-freelance-projects-better-my-test",
-      "reason": "Retry succeeded"
     }
   ]
 }
