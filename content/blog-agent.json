@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxqjtxrh_jqbv6z",
+      "at": "2026-12-16T19:54:17.222Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 3,
+      "error": "Model did not return JSON",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxpnbj7g_ix35q1",
       "at": "2026-12-16T04:44:10.835Z",
       "status": "error",
@@ -638,15 +648,6 @@
       "weekdayUtc": 3,
       "error": "Model did not return JSON",
       "reason": "Superseded by retry run_mw9q7ari_jmtnd1"
-    },
-    {
-      "id": "run_mvhnglh0_srcynl",
-      "at": "2026-10-21T05:06:32.966Z",
-      "status": "error",
-      "attempts": 1,
-      "weekdayUtc": 3,
-      "error": "Model did not return JSON",
-      "reason": "Publish failed"
     }
   ]
 }
