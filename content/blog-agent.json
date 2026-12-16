@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxpnbj7g_ix35q1",
+      "at": "2026-12-16T04:44:10.835Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mvhnto1v_4ujgb9",
+      "weekdayUtc": 3,
+      "error": "Rejected: body too thin (462 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxoe1ob5_oi9xyy",
       "at": "2026-12-15T07:36:48.167Z",
       "status": "error",
@@ -637,14 +647,6 @@
       "weekdayUtc": 3,
       "error": "Model did not return JSON",
       "reason": "Publish failed"
-    },
-    {
-      "id": "run_mvfi0ij7_hz6liv",
-      "at": "2026-10-19T16:58:32.275Z",
-      "status": "skipped",
-      "reason": "Already published successfully today",
-      "attempts": 0,
-      "weekdayUtc": 1
     }
   ]
 }
