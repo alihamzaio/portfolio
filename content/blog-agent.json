@@ -20,6 +20,15 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxt6sydd_047tdx",
+      "at": "2026-12-18T16:12:54.873Z",
+      "status": "error",
+      "attempts": 1,
+      "weekdayUtc": 5,
+      "error": "Rejected: body too thin (472 words; need 900+)",
+      "reason": "Publish failed"
+    },
+    {
       "id": "run_mxrryouw_861lyu",
       "at": "2026-12-17T16:29:42.058Z",
       "status": "error",
@@ -637,16 +646,6 @@
       "retryOf": "run_mvhnto1v_4ujgb9",
       "weekdayUtc": 3,
       "error": "Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m0hc5g7be6jspsgy8xpp98f0` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 1000, Requested 273. Please try again in 16.38s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",
-      "reason": "Retry failed"
-    },
-    {
-      "id": "run_mvhnxytx_5at6mo",
-      "at": "2026-10-21T05:20:03.432Z",
-      "status": "error",
-      "attempts": 3,
-      "retryOf": "run_mvhnto1v_4ujgb9",
-      "weekdayUtc": 3,
-      "error": "Rejected: body needs H2 sections",
       "reason": "Retry failed"
     }
   ]
