@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxukm7vd_b5ge7e",
+      "at": "2026-12-19T15:27:21.388Z",
+      "status": "error",
+      "attempts": 2,
+      "retryOf": "run_mxt6sydd_047tdx",
+      "weekdayUtc": 6,
+      "error": "Rejected: body too thin (460 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxt6sydd_047tdx",
       "at": "2026-12-18T16:12:54.873Z",
       "status": "error",
@@ -637,16 +647,6 @@
       "prUrl": "https://github.com/alihamzaio/portfolio/commit/af66537e5bb8b5b8f4a166ab187c31ba08684331",
       "postUrl": "/blog/why-your-mvp-scope-is-too-big-how-i-cut-feature-creep-before-kickoff",
       "reason": "Retry succeeded"
-    },
-    {
-      "id": "run_mvho1t4x_nl5132",
-      "at": "2026-10-21T05:23:02.680Z",
-      "status": "error",
-      "attempts": 3,
-      "retryOf": "run_mvhnto1v_4ujgb9",
-      "weekdayUtc": 3,
-      "error": "Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m0hc5g7be6jspsgy8xpp98f0` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 1000, Requested 273. Please try again in 16.38s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",
-      "reason": "Retry failed"
     }
   ]
 }
