@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxw0ilsw_cjxkye",
+      "at": "2026-12-20T15:40:12.836Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mxukm7vd_b5ge7e",
+      "weekdayUtc": 0,
+      "error": "Rejected: body too thin (279 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxukm7vd_b5ge7e",
       "at": "2026-12-19T15:27:21.388Z",
       "status": "error",
@@ -632,21 +642,6 @@
       "weekdayUtc": 3,
       "error": "Rejected: body too thin (314 words; need 900+)",
       "reason": "Retry failed"
-    },
-    {
-      "id": "run_mvho67sg_adqwez",
-      "at": "2026-10-21T05:26:28.297Z",
-      "status": "ok",
-      "attempts": 3,
-      "retryOf": "run_mvhnto1v_4ujgb9",
-      "weekdayUtc": 3,
-      "topic": "Freelance MVP scoping, estimates, and client kickoff habits that prevent rework",
-      "title": "Why your MVP scope is too big: how I cut feature creep before kickoff",
-      "topicSource": "retry",
-      "slug": "why-your-mvp-scope-is-too-big-how-i-cut-feature-creep-before-kickoff",
-      "prUrl": "https://github.com/alihamzaio/portfolio/commit/af66537e5bb8b5b8f4a166ab187c31ba08684331",
-      "postUrl": "/blog/why-your-mvp-scope-is-too-big-how-i-cut-feature-creep-before-kickoff",
-      "reason": "Retry succeeded"
     }
   ]
 }
