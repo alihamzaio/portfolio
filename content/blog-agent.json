@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mxyzdb6b_hqicwn",
+      "at": "2026-12-22T17:31:24.700Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mxukm7vd_b5ge7e",
+      "weekdayUtc": 2,
+      "error": "Rejected: body too thin (549 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxxosinv_eho17q",
       "at": "2026-12-21T19:47:32.303Z",
       "status": "error",
@@ -631,16 +641,6 @@
       "retryOf": "run_mvhnto1v_4ujgb9",
       "weekdayUtc": 5,
       "error": "Rejected: body too thin (468 words; need 900+)",
-      "reason": "Retry failed"
-    },
-    {
-      "id": "run_mvjolet2_jc49bc",
-      "at": "2026-10-22T15:13:49.568Z",
-      "status": "error",
-      "attempts": 3,
-      "retryOf": "run_mvhnto1v_4ujgb9",
-      "weekdayUtc": 4,
-      "error": "Model did not return JSON",
       "reason": "Retry failed"
     }
   ]
