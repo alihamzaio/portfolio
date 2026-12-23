@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_my0e5p52_u2qbv1",
+      "at": "2026-12-23T17:13:09.976Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mxukm7vd_b5ge7e",
+      "weekdayUtc": 3,
+      "error": "Model did not return JSON",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_mxyzdb6b_hqicwn",
       "at": "2026-12-22T17:31:24.700Z",
       "status": "error",
@@ -632,16 +642,6 @@
       "prUrl": "https://github.com/alihamzaio/portfolio/commit/2049d165f054ad3d7150c55a75b798e9a3aa29ae",
       "postUrl": "/blog/how-i-stopped-scope-creep-before-the-first-line-of-code",
       "reason": "Retry succeeded"
-    },
-    {
-      "id": "run_mvl3l37g_5ppi4i",
-      "at": "2026-10-23T15:01:14.949Z",
-      "status": "error",
-      "attempts": 3,
-      "retryOf": "run_mvhnto1v_4ujgb9",
-      "weekdayUtc": 5,
-      "error": "Rejected: body too thin (468 words; need 900+)",
-      "reason": "Retry failed"
     }
   ]
 }
