@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_my391o9t_kfyo0s",
+      "at": "2026-12-25T17:13:22.666Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mxukm7vd_b5ge7e",
+      "weekdayUtc": 5,
+      "error": "Rejected: body too thin (328 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_my1tmlkr_g0jibz",
       "at": "2026-12-24T17:13:58.915Z",
       "status": "error",
@@ -626,16 +636,6 @@
       "retryOf": "run_mvhnto1v_4ujgb9",
       "weekdayUtc": 1,
       "error": "Rejected: body too thin (566 words; need 900+)",
-      "reason": "Retry failed"
-    },
-    {
-      "id": "run_mvnx0w1w_7chvyy",
-      "at": "2026-10-25T14:20:53.382Z",
-      "status": "error",
-      "attempts": 3,
-      "retryOf": "run_mvhnto1v_4ujgb9",
-      "weekdayUtc": 0,
-      "error": "Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
       "reason": "Retry failed"
     }
   ]
