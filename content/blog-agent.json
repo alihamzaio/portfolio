@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_my4mihtm_37s6m0",
+      "at": "2026-12-26T16:18:08.659Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mxukm7vd_b5ge7e",
+      "weekdayUtc": 6,
+      "error": "Rejected: body too thin (424 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_my391o9t_kfyo0s",
       "at": "2026-12-25T17:13:22.666Z",
       "status": "error",
@@ -626,16 +636,6 @@
       "retryOf": "run_mvhnto1v_4ujgb9",
       "weekdayUtc": 2,
       "error": "Model did not return JSON",
-      "reason": "Retry failed"
-    },
-    {
-      "id": "run_mvpho3is_7sxc6i",
-      "at": "2026-10-26T16:46:34.663Z",
-      "status": "error",
-      "attempts": 3,
-      "retryOf": "run_mvhnto1v_4ujgb9",
-      "weekdayUtc": 1,
-      "error": "Rejected: body too thin (566 words; need 900+)",
       "reason": "Retry failed"
     }
   ]
