@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_my7r0cgc_cl11dm",
+      "at": "2026-12-28T20:47:18.492Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mxukm7vd_b5ge7e",
+      "weekdayUtc": 1,
+      "error": "Rejected: body too thin (342 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_my63bocl_sb1dwm",
       "at": "2026-12-27T16:56:30.168Z",
       "status": "error",
@@ -627,16 +637,6 @@
       "prUrl": "https://github.com/alihamzaio/portfolio/commit/3d584512fc68bf032c71e1771576fb585f7ffe56",
       "postUrl": "/blog/how-i-optimized-seo-for-a-next-js-portfolio-site-without-breaking-build-performa",
       "reason": "Retry succeeded"
-    },
-    {
-      "id": "run_mvsc636h_9h7tdr",
-      "at": "2026-10-28T16:35:54.871Z",
-      "status": "error",
-      "attempts": 3,
-      "retryOf": "run_mvhnto1v_4ujgb9",
-      "weekdayUtc": 3,
-      "error": "Rejected: body too thin (490 words; need 900+)",
-      "reason": "Retry failed"
     }
   ]
 }
