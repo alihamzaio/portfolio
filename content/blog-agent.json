@@ -20,6 +20,16 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mybv1vhz_mx5ypd",
+      "at": "2026-12-31T17:51:32.999Z",
+      "status": "error",
+      "attempts": 3,
+      "retryOf": "run_mxukm7vd_b5ge7e",
+      "weekdayUtc": 4,
+      "error": "Rejected: body too thin (571 words; need 900+)",
+      "reason": "Retry failed"
+    },
+    {
       "id": "run_myaf69gc_b29d2c",
       "at": "2026-12-30T17:39:17.678Z",
       "status": "error",
@@ -617,21 +627,6 @@
       "weekdayUtc": 0,
       "error": "Rejected: body too thin (505 words; need 900+)",
       "reason": "Retry failed"
-    },
-    {
-      "id": "run_mvwkme3q_ceblsl",
-      "at": "2026-10-31T15:43:37.163Z",
-      "status": "ok",
-      "attempts": 3,
-      "retryOf": "run_mvhnto1v_4ujgb9",
-      "weekdayUtc": 6,
-      "topic": "Freelance MVP scoping, estimates, and client kickoff habits that prevent rework",
-      "title": "How I Stop Scope Creep Before the First Commit",
-      "topicSource": "retry",
-      "slug": "how-i-stop-scope-creep-before-the-first-commit",
-      "prUrl": "https://github.com/alihamzaio/portfolio/commit/ab648a278cf68a9dc18dd3cb5ba266b828efd92d",
-      "postUrl": "/blog/how-i-stop-scope-creep-before-the-first-commit",
-      "reason": "Retry succeeded"
     }
   ]
 }
