@@ -20,6 +20,21 @@
   "useTrendTopics": true,
   "runs": [
     {
+      "id": "run_mydb4l4j_fwsi0x",
+      "at": "2027-01-01T18:09:19.552Z",
+      "status": "ok",
+      "attempts": 3,
+      "retryOf": "run_mxukm7vd_b5ge7e",
+      "weekdayUtc": 5,
+      "topic": "Next.js App Router, Vercel deploys, and production debugging from real projects",
+      "title": "Why my Next.js admin dashboard broke after a Vercel deploy: a postmortem on server components and stale data",
+      "topicSource": "retry",
+      "slug": "why-my-next-js-admin-dashboard-broke-after-a-vercel-deploy-a-postmortem-on-serve",
+      "prUrl": "https://github.com/alihamzaio/portfolio/commit/e5f991563858034949f12805f25b3bb346b2e45c",
+      "postUrl": "/blog/why-my-next-js-admin-dashboard-broke-after-a-vercel-deploy-a-postmortem-on-serve",
+      "reason": "Retry succeeded"
+    },
+    {
       "id": "run_mybv1vhz_mx5ypd",
       "at": "2026-12-31T17:51:32.999Z",
       "status": "error",
@@ -147,7 +162,7 @@
       "retryOf": "run_mxt6sydd_047tdx",
       "weekdayUtc": 6,
       "error": "Rejected: body too thin (460 words; need 900+)",
-      "reason": "Retry failed"
+      "reason": "Superseded by retry run_mydb4l4j_fwsi0x"
     },
     {
       "id": "run_mxt6sydd_047tdx",
@@ -616,16 +631,6 @@
       "retryOf": "run_mvhnto1v_4ujgb9",
       "weekdayUtc": 1,
       "error": "Rejected: body too thin (459 words; need 900+)",
-      "reason": "Retry failed"
-    },
-    {
-      "id": "run_mvy2ck2y_qrhyg0",
-      "at": "2026-11-01T16:47:37.604Z",
-      "status": "error",
-      "attempts": 3,
-      "retryOf": "run_mvhnto1v_4ujgb9",
-      "weekdayUtc": 0,
-      "error": "Rejected: body too thin (505 words; need 900+)",
       "reason": "Retry failed"
     }
   ]
